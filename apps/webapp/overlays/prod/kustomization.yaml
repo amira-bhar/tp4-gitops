@@ -1,0 +1,9 @@
+resources:
+  - ../../base
+namespace: webapp-prod
+replicas:
+  - name: webapp
+    count: 3
+images:
+  - name: nginx
+    newTag: "1.25"
