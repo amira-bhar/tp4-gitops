@@ -1,0 +1,4 @@
+resources:
+  - argocd-metrics.yaml
+  - argocd-server-metrics.yaml
+  - argocd-repo-server-metrics.yaml
