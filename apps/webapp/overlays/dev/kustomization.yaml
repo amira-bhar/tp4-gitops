@@ -6,4 +6,4 @@ replicas:
     count: 4
 images:
   - name: nginx
-    newTag: "tag-inexistant"
+    newTag: "1.25"
