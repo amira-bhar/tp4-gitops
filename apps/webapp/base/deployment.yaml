@@ -4,6 +4,7 @@ metadata:
   name: webapp
 spec:
   replicas: 2
+  progressDeadlineSeconds: 30      
   selector:
     matchLabels: { app: webapp }
   template:
